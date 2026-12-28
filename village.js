@@ -7,7 +7,7 @@ const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
 try{
  const renderer=new THREE.WebGLRenderer({alpha:true,antialias:true,powerPreference:'high-performance'});renderer.setClearColor(0x000000,0);renderer.setPixelRatio(Math.min(devicePixelRatio||1,1.6));renderer.outputColorSpace=THREE.SRGBColorSpace;renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.14;
  renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;host.appendChild(renderer.domElement);
- const scene=new THREE.Scene(),camera=new THREE.OrthographicCamera(-2.35,2.35,2.35,-2.35,.1,30);camera.position.set(0,3.30,7.7);camera.lookAt(0,.97,0);
+ const scene=new THREE.Scene();scene.background=null;const camera=new THREE.OrthographicCamera(-2.35,2.35,2.35,-2.35,.1,30);camera.position.set(0,3.77,7.7);camera.lookAt(0,1.44,0);
  const rig=new THREE.Group();scene.add(rig);
  const ambient=new THREE.HemisphereLight(0xb9d8ff,0x533015,1.28);scene.add(ambient);
  const key=new THREE.DirectionalLight(0xffd4a1,3.0);key.position.set(-3,5,4);key.castShadow=true;key.shadow.mapSize.set(1024,1024);key.shadow.camera.left=-3.2;key.shadow.camera.right=3.2;key.shadow.camera.top=3.2;key.shadow.camera.bottom=-3.2;key.shadow.camera.near=.1;key.shadow.camera.far=14;key.shadow.bias=-.0003;key.shadow.normalBias=.025;scene.add(key);

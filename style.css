@@ -31,3 +31,13 @@ header{display:flex;align-items:center;gap:15px;position:absolute;top:max(27px,5
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.1s!important}}
 
 #rotationFallback{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;pointer-events:none}
+
+/* V5 — optically clear glass. The 3D renderer has a transparent framebuffer:
+   no opaque disc, no hidden photographic scenery behind the moving model. */
+.outer-glass{position:absolute;inset:0;z-index:6;pointer-events:none;filter:drop-shadow(0 10px 18px #0005)}
+.world3d{background:transparent!important;mask-image:radial-gradient(ellipse at center,#000 0 94%,transparent 100%);z-index:1}
+#villageFallback,#rotationFallback{background:transparent!important}
+.glass-sheen{z-index:5;opacity:.30;background:radial-gradient(ellipse at 20% 19%,#f1f6ff17,transparent 32%),linear-gradient(126deg,#d4ebff0b,transparent 35%,transparent 75%,#ffd79b0c);box-shadow:inset 0 0 13px #dcecff18}
+#letterCanvas{z-index:7}
+[data-state="secret"] .outer-glass{filter:drop-shadow(0 0 30px #9958ec78) saturate(.85)}
+#outside{opacity:1}

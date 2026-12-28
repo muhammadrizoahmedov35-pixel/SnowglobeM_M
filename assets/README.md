@@ -1,10 +1,8 @@
-# Asset sources
-- Reference image: supplied by the user; used as a blurred ambient backdrop. The rotating village is drawn procedurally.
-- Jingle Bells: J. Pierpont, Songs of Service (1918), item 139. Henry S. Sawyer arrangement (1911). Public-domain composition and old edition. https://hymnary.org/hymn/SoS1918/139
-- Für Elise: Ludwig van Beethoven, WoO 59, first edition from Ludwig Nohl, Neue Briefe Beethovens (1867), p. 28. https://commons.wikimedia.org/wiki/File:Beethoven_WoO_59_Erstausgabe.png
-- Both MP3s are newly synthesized, short looping arrangements/excerpts, not recordings by commercial artists.
+# Asset sources / credits
 
-V2 visual materials:
-- winter-night.png: newly generated photorealistic winter window and wooden table background.
-- gift-parts.png: newly generated transparent photographic-style sprite of matching velvet box parts and satin bow; CSS positions the pieces.
-- globe.png: newly generated isolated globe based on the user-provided reference. The browser layers moving particles, highlights and a violet glow over it.
+- reference.webp: user-supplied snow globe image.
+- winter-night.png, gift-parts.png: generated photorealistic scene background and gift box pieces.
+- globe.png: generated from the user-supplied visual reference.
+- turntable/frame-01.png through frame-16.png: generated photographic rotation frames, derived from the globe reference; the static outer rim and walnut stand are preserved by clipping the animated layer.
+- Jingle Bells (J. Pierpont): new music-box arrangement from Songs of Service (1918), pp. 225–226, item 139; Henry S. Sawyer arrangement (copyright 1911, public domain). https://hymnary.org/hymn/SoS1918/139 . Rendered locally from MIDI using GM instruments.
+- Für Elise, WoO 59 (L. van Beethoven): complete score, Breitkopf & Härtel 1888 edition. Public-domain MIDI by Mutopia Project, ID 931, typeset by Stelios Samelis (2015). https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=931&lang=en . Rendered locally to MP3; not a commercial recording.

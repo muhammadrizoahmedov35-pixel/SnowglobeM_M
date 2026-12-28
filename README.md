@@ -1,19 +1,20 @@
-# Maftuna — Winter Night (2027)
+# Maftuna — Winter Night V3 (2027)
 
-Fotorealistik raqamli sovg‘a. Qorli deraza oldida zumrad baxmal sovg‘a qutisi, oltin atlas bantik va sirli billur shar.
+## GitHub / Vercel yangilash
 
-## GitHub / Vercel
+ZIP ichidagi index.html, style.css, script.js va **assets** papkasini aynan shu tuzilishda mavjud repository root qismiga yuklang, eski fayllarni almashtiring. **assets/turntable/** papkasidagi 16 ta PNG ham yuklanishi shart. Commit qiling, Vercel avtomatik yangi deployment chiqaradi. Framework Preset: Other; Root Directory: ./; Build Command: bo‘sh; Output Directory: .; package manager kerak emas.
 
-Avvalgi versiya o‘rniga ZIP ichidagi barcha fayllarni, ayniqsa assets papkasini repository ildiziga joylang. index.html, style.css, script.js va assets bitta darajada turishi kerak. Vercel'ga ulangan repository'da commit qiling — yangi deployment ishga tushadi. Framework Preset: Other, Root Directory: ./, build command: bo‘sh, output: . (root). NPM, API yoki tashqi CDN kerak emas.
+## V3 sahnalari
 
-## Ishlatish
+1. Oltin bantikning uchini barmoqni uzmasdan pastga torting. Yetarli masofa bosib o‘tilganda quti ochiladi.
+2. Oltin nuqtalar yog‘adi; Jingle Bells (99 s) boshlanadi. Billur shisha va taglik joyida; ichidagi qishki manzara soat yo‘nalishidagi 16 rakursdan yasalgan 14 soniyalik to‘liq aylanish bilan harakatlanadi.
+3. "Sirni ochish" bosilsa, shar chayqaladi, ichidagi manzara yo‘qolib binafsha qutb yog‘dusi paydo bo‘ladi. Für Elise (134 s) boshlanadi.
+4. Maktub pastdan yuqoriga sekin o‘tadi va shisha tepasida asta yo‘qoladi.
+5. So‘nggi jumla yuqoridan chiqib ketgach, oltin manzara qaytadi, Jingle Bells boshidan 15 soniya chaladi va ichki manzara aylanadi. Keyin musiqa to‘xtaydi.
+6. Qayta boshlash tugmasi har doim birinchi sahnaga qaytaradi.
 
-1. Oltin bantikning yoritilgan uchiga barmoq bilan bosing va barmoqni uzmasdan pastga torting. Yetarli masofaga tortilmasa, lenta dastlabki joyiga qaytadi. Sichqoncha bilan ham tortish mumkin; klaviatura uchun Enter yoki Space mavjud.
-2. Bantik yechiladi, qopqoq ko‘tariladi va oltin nur ichidan billur shar chiqadi. Jingle Bells boshlanadi (brauzer audio ijrosini bloklasa, musiqa tugmasini bosing).
-3. Sharni sekin siljitish mumkin. Bu fotografik 2.5D qiyshayish (to‘liq 360° 3D model emas) — suratdagi realistik detallar shu usulda saqlanadi.
-4. Sirni ochish tugmasi shisha sharni chayqatadi, binafsha yog‘du va Für Elise ostida shaxsiy xabarlarni ketma-ket ochadi.
-5. Musiqa va qayta boshlash tugmalari mavjud.
+Ayrim mobil brauzerlarda musiqa boshlanishi uchun ruxsat beruvchi birinchi interaksiya yoki musiqa tugmasi talab qilinishi mumkin. Aylanish fotografik ko‘p-rakursli animatsiya bo‘lib, haqiqiy 3D mesh emas. Matn script.js ichidagi lines massivida.
 
-Maktub script.js ichidagi lines massivida. Audio assets papkasida. Har ikkala kuy tarixiy notalardan sintez qilingan qisqa instrumental variantlar.
+## Sinov
 
-Shaxsiy xabarni internetga ochiq joylashdan oldin ulashish doirasini hisobga oling.
+JavaScript sintaksisi, fayl yo‘llari, audio davomiyligi, 16 ta aylanish kadri va sahna holatlari (shu jumladan yakuniy 15 000 ms) tekshirildi. Jonli telefon brauzerida vizual test qilinmagan.

@@ -1,20 +1,17 @@
-# Maftuna — Winter Night V3 (2027)
+# Maftuna — Winter Night V4
 
-## GitHub / Vercel yangilash
+## Yangilash
 
-ZIP ichidagi index.html, style.css, script.js va **assets** papkasini aynan shu tuzilishda mavjud repository root qismiga yuklang, eski fayllarni almashtiring. **assets/turntable/** papkasidagi 16 ta PNG ham yuklanishi shart. Commit qiling, Vercel avtomatik yangi deployment chiqaradi. Framework Preset: Other; Root Directory: ./; Build Command: bo‘sh; Output Directory: .; package manager kerak emas.
+ZIP ichidagi barcha fayllarni mavjud GitHub repository ildiziga joylang. **index.html, style.css, script.js, village.js** bir darajada, barcha media, 3D model va kutubxonalar **assets/** papkasida bo‘lsin. V4 da alohida turntable papkasi kerak emas. Vercel framework: Other, build command: bo‘sh, output: . (root). Commit'dan keyin Vercel qayta deploy qiladi.
 
-## V3 sahnalari
+## V4
 
-1. Oltin bantikning uchini barmoqni uzmasdan pastga torting. Yetarli masofa bosib o‘tilganda quti ochiladi.
-2. Oltin nuqtalar yog‘adi; Jingle Bells (99 s) boshlanadi. Billur shisha va taglik joyida; ichidagi qishki manzara soat yo‘nalishidagi 16 rakursdan yasalgan 14 soniyalik to‘liq aylanish bilan harakatlanadi.
-3. "Sirni ochish" bosilsa, shar chayqaladi, ichidagi manzara yo‘qolib binafsha qutb yog‘dusi paydo bo‘ladi. Für Elise (134 s) boshlanadi.
-4. Maktub pastdan yuqoriga sekin o‘tadi va shisha tepasida asta yo‘qoladi.
-5. So‘nggi jumla yuqoridan chiqib ketgach, oltin manzara qaytadi, Jingle Bells boshidan 15 soniya chaladi va ichki manzara aylanadi. Keyin musiqa to‘xtaydi.
-6. Qayta boshlash tugmasi har doim birinchi sahnaga qaytaradi.
+- Quti fotografik bir butun obyekt: lenta baxmal qutini o‘raydi, tugun qopqoqqa tegib turadi. Barmoqni lenta uchida ushlab pastga tortish 16 bosqichli, bitta sprite ichidagi untying animatsiyasini boshqaradi. Yetarli masofadan oldin qo‘yib yuborilsa qayta bog‘lanadi. Keyin qopqoq ochiladi.
+- Ichkaridagi uy, loglar, derazalar, qorli archalar, o‘rindiqlar va fonarlar Blender'da yaratilgan haqiqiy 3D geometriya (GLB) va teksturalardir. Three.js yordamida bir butun platforma 15 soniyada 360° uzluksiz aylanadi. Shisha va yog‘och taglik qimirlamaydi. WebGL ishlamasa, o‘sha modeldan Blender'da render qilingan 14 soniyalik uzluksiz MP4 ishlaydi.
+- Sir ochilganda 3D manzara yo‘qoladi, tabiiy fotografik binafsha aurora animatsiyasi ko‘rinadi. Yozuv oyna egriligiga moslab harflar bo‘yicha chiziladi, pastdan kirib yuqoridan nurga aylanib chiqib ketadi.
+- Jingle Bells 99 soniya, Für Elise 134 soniya, so‘ng yakuniy Jingle Bells 15 soniya. Avtomatik ovoz cheklansa musiqa tugmasini bosing.
+- Matn script.js ichidagi lines massivida.
 
-Ayrim mobil brauzerlarda musiqa boshlanishi uchun ruxsat beruvchi birinchi interaksiya yoki musiqa tugmasi talab qilinishi mumkin. Aylanish fotografik ko‘p-rakursli animatsiya bo‘lib, haqiqiy 3D mesh emas. Matn script.js ichidagi lines massivida.
+## Tekshiruv va chegaralar
 
-## Sinov
-
-JavaScript sintaksisi, fayl yo‘llari, audio davomiyligi, 16 ta aylanish kadri va sahna holatlari (shu jumladan yakuniy 15 000 ms) tekshirildi. Jonli telefon brauzerida vizual test qilinmagan.
+Blender'da modelning old, yon va orqa tomoni real render qilindi; MP4 davomiyligi va sahna holatlari kod orqali tekshirildi. Quti animatsiyasi fotoreal tasvirlar asosidagi vizual simulyatsiya, to‘liq fizik mato simulyatsiyasi emas. 3D manzara original suratga mutlaqo aynan o‘xshamaydi; u original, teksturali miniature 3D model. Jonli telefon brauzerida yakuniy vizual sinov qilinmagan.

@@ -3,36 +3,30 @@
 <body>
 <main id="experience" data-state="wrapped">
   <div class="room" aria-hidden="true"></div><div class="vignette" aria-hidden="true"></div><canvas id="outside" aria-hidden="true"></canvas>
-  <header><span>✧</span><h1>Maftuna</h1><span>✧</span></header>
-  <div class="year">2 0 2 7</div>
-  <section id="stage" aria-label="Maftunaga atalgan qishki sovg‘a">
+  <header><span>✧</span><h1>Maftuna</h1><span>✧</span></header><div class="year">2 0 2 7</div>
+  <section id="stage" aria-label="Qishki sovg‘a">
     <div class="floor-shadow"></div><div class="gift-light"></div>
     <div id="gift" class="gift">
-      <div class="piece box-back"></div>
-      <div class="piece box-front"></div>
-      <div class="piece lid"></div>
-      <div class="gold-band"></div>
-      <div class="piece bow"></div>
-      <div class="loose-tail"></div>
-      <button id="ribbon" aria-label="Oltin lentani pastga tortib sovg‘ani ochish" type="button"><span class="pull-glow"></span></button>
+      <img id="giftPhoto" src="assets/gift-closed.png" alt="Oltin atlas lenta bilan bog‘langan zumrad baxmal quti" draggable="false">
+      <canvas id="giftCanvas" aria-hidden="true"></canvas>
+      <button id="ribbon" aria-label="Bantikning uchini pastga torting" type="button"><span class="pull-glow"></span></button>
     </div>
-    <div id="globe" class="globe" aria-hidden="true">
-      <div class="globe-inner">
-        <img src="assets/globe.png" alt="Ichida oltin chiroqlar, yog‘och uy va qorli archalar bo‘lgan billur shar" draggable="false">
-        <canvas id="turntable" aria-hidden="true"></canvas>
-        <div class="violet-aura"></div><canvas id="aurora" aria-hidden="true"></canvas>
-        <canvas id="inside" aria-hidden="true"></canvas>
-        <div class="glass-sheen"></div>
-        <div id="message" aria-label="Maftunaga atalgan tabrik"><div id="letterTrack"></div></div>
-      </div>
-    </div>
+    <div id="globe" class="globe" aria-hidden="true"><div class="globe-inner">
+      <img class="outer-glass" src="assets/globe.png" alt="Billur shar va yog‘och taglik" draggable="false">
+      <div id="world3d" class="world3d" aria-label="Uzluksiz aylanadigan uch o‘lchamli qishki manzara"><img id="villageFallback" src="assets/village-preview.png" alt=""><video id="rotationFallback" src="assets/village-rotation.mp4" muted playsinline loop preload="metadata" hidden></video></div>
+      <canvas id="inside" aria-hidden="true"></canvas>
+      <div class="aurora-layer"><img src="assets/aurora.gif" alt="" draggable="false"></div>
+      <div class="violet-aura"></div><div class="glass-sheen"></div>
+      <canvas id="letterCanvas" aria-label="Maftunaga atalgan maktub"></canvas><div id="letterAccessible" class="sr-only"></div>
+    </div></div>
     <div id="burst" aria-hidden="true"></div>
   </section>
   <div class="controls">
-    <div id="unwrapHelp" class="unwrap-help"><span class="down-line"></span><p>Bantik uchini pastga torting</p></div>
+    <div id="unwrapHelp" class="unwrap-help"><span class="down-line"></span><p>Oltin lentani pastga torting</p></div>
     <button id="reveal" class="primary" type="button" hidden>✧ Sirni ochish</button>
     <div class="small-controls"><button class="secondary" id="sound" type="button" aria-pressed="false" hidden>♫ Musiqani yoqish</button><button class="secondary" id="reset" type="button" hidden>↺ Qayta boshlash</button></div>
   </div>
 </main>
-<audio id="bells" src="assets/jingle-bells.mp3" loop preload="auto"></audio><audio id="elise" src="assets/fur-elise.mp3" preload="auto"></audio><script src="script.js"></script>
+<audio id="bells" src="assets/jingle-bells.mp3" loop preload="auto"></audio><audio id="elise" src="assets/fur-elise.mp3" preload="auto"></audio>
+<script type="module" src="village.js"></script><script src="script.js"></script>
 </body></html>
